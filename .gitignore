@@ -1,0 +1,27 @@
+# Secrets — never commit
+.env
+
+# Large datasets / downloaded archives (keep out of git; see README for source)
+archive*/
+*.zip
+kaggle_access.log
+attack_slice.log
+access.log
+client_hostname.csv
+
+# Keep the small committed demo log (negate the broad *.log ignore below)
+*.log
+!sample_access.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
